@@ -1,0 +1,43 @@
+{
+  "title": "MX06 termotiskárna",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Přidat MX06",
+        "description": "Zadejte Bluetooth adresu tiskárny. Zapněte ji poblíž aktivní Bluetooth proxy.",
+        "data": {
+          "address": "Bluetooth adresa"
+        }
+      },
+      "confirm": {
+        "title": "Přidat MX06",
+        "description": "Přidat tiskárnu {address}?"
+      }
+    },
+    "error": {
+      "invalid_address": "Zadejte adresu ve tvaru AA:BB:CC:DD:EE:FF"
+    },
+    "abort": {
+      "already_configured": "Tiskárna je již nastavená"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Nastavení tisku",
+        "description": "Výchozí hodnoty pro tisk. Akce je může přepsat. sans = bezpatkové, serif = patkové, mono = pevná šířka. 8 bodů je přibližně 1 mm.",
+        "data": {
+          "font_family": "Rodina písma (sans / serif / mono)",
+          "font_size": "Velikost písma (body tiskárny)",
+          "bold": "Tučné písmo",
+          "italic": "Kurzíva",
+          "alignment": "Zarovnání (left / center / right)",
+          "margin": "Okraje (body)",
+          "line_spacing": "Mezera mezi řádky (body)",
+          "energy": "Intenzita tisku",
+          "feed_rows": "Posun papíru po tisku (body)"
+        }
+      }
+    }
+  }
+}

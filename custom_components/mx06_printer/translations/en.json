@@ -1,0 +1,43 @@
+{
+  "title": "MX06 Thermal Printer",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Add MX06",
+        "description": "Enter the printer Bluetooth address. Wake it near an active Bluetooth proxy.",
+        "data": {
+          "address": "Bluetooth address"
+        }
+      },
+      "confirm": {
+        "title": "Add MX06",
+        "description": "Add printer {address}?"
+      }
+    },
+    "error": {
+      "invalid_address": "Enter an address such as AA:BB:CC:DD:EE:FF"
+    },
+    "abort": {
+      "already_configured": "This printer is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Print settings",
+        "description": "Defaults for printing; individual actions can override them. About 8 dots per mm.",
+        "data": {
+          "font_family": "Font family (sans / serif / mono)",
+          "font_size": "Font size (printer dots)",
+          "bold": "Bold",
+          "italic": "Italic",
+          "alignment": "Alignment (left / center / right)",
+          "margin": "Margins (dots)",
+          "line_spacing": "Line spacing (dots)",
+          "energy": "Print intensity",
+          "feed_rows": "Paper feed after printing (dots)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+print_text:
+  name: Print text
+  description: Print locally. Omitted settings use the printer options. Wake the printer
+    first.
+  fields:
+    address:
+      name: Bluetooth address
+      required: true
+      example: AA:BB:CC:DD:EE:FF
+      selector:
+        text: null
+    text:
+      name: Text
+      required: true
+      selector:
+        text:
+          multiline: true
+    font_size:
+      name: Font size (printer dots)
+      selector:
+        number:
+          min: 12
+          max: 48
+          mode: box
+    bold:
+      name: Bold
+      selector:
+        boolean: null
+    energy:
+      name: Print intensity
+      description: Default 18432 (0x4800); original test used 16384 (0x4000).
+      selector:
+        number:
+          min: 8192
+          max: 24576
+          mode: box
+    font_family:
+      name: Font family (sans / serif / mono)
+      selector:
+        select:
+          options:
+          - sans
+          - serif
+          - mono
+    alignment:
+      name: Alignment (left / center / right)
+      selector:
+        select:
+          options:
+          - left
+          - center
+          - right
+    italic:
+      name: Italic
+      selector:
+        boolean: null
+    margin:
+      name: Margins (dots)
+      selector:
+        number:
+          min: 0
+          max: 48
+          mode: box
+    line_spacing:
+      name: Line spacing (dots)
+      selector:
+        number:
+          min: 0
+          max: 24
+          mode: box
+    feed_rows:
+      name: Paper feed after printing (dots)
+      selector:
+        number:
+          min: 0
+          max: 256
+          mode: box
